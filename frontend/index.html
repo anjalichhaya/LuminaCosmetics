@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Cosmetics | Premium Beauty</title>
+    <meta name="description" content="Discover premium skincare and cosmetics. Shop our luxury collection.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Lumina.</div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">About</a>
+        </div>
+        <div class="cart-icon" id="cart-btn">
+            Cart (<span id="cart-count">0</span>)
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Embrace Your Natural Glow.</h1>
+            <p>Experience the ultimate luxury in cosmetic and skincare, crafted for your unique beauty.</p>
+            <a href="#shop" class="btn-primary">Shop Collection</a>
+        </div>
+        <div class="hero-image">
+            <!-- decorative background elements applied via css -->
+        </div>
+    </header>
+
+    <section id="shop" class="shop-section">
+        <h2>Our Signature Collection</h2>
+        <div class="product-grid" id="product-grid">
+            <!-- Products will be injected here by JS -->
+            <div class="loading">Loading luxurious products...</div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 Lumina Cosmetics. All rights reserved.</p>
+    </footer>
+
+    <!-- Cart Sidebar/Modal -->
+    <div class="cart-overlay" id="cart-overlay">
+        <div class="cart-sidebar">
+            <div class="cart-header">
+                <h2>Your Cart</h2>
+                <button class="close-btn" id="close-cart">&times;</button>
+            </div>
+            <div class="cart-items" id="cart-items">
+                <!-- Cart items injected here -->
+                <p class="empty-cart">Your cart is empty.</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cart-total-price">$0.00</span>
+                </div>
+                <button class="btn-primary checkout-btn" id="checkout-btn" disabled>Checkout Securely</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="toast"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
